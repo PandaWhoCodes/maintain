@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build & Expo caches
+.expo/
+dist/
+web-build/
+coverage/
+*.tsbuildinfo
+.metro-health-check*
+
+# Environment & secrets (keep *.env.example templates)
+.env
+.env.*
+!.env.example
+!apps/api/.env.example
+
+# Keys, certificates & signing credentials
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+*.orig.*
+
+# Local SQLite / libSQL databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs & OS / editor artifacts
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+.claude/

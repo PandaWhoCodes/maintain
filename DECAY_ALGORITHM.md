@@ -167,6 +167,6 @@ Suppose today is mid-monsoon and the house looks like this:
 
 1. **Weighted Mean**: `(91*2 + 53*3 + 72*3 + 90*3 + 93*2 + 93*1) / 14 = 1106 / 14 = 79.0`
 2. **Worst Critical Task (`c >= 2`)**: Bosch Washer at `53`
-3. **Overall Home Health Score**: `round(0.75 * 79.0 + 0.25 * 53) = 72 / 100` (**Amber — 2 quick tasks will bring the house back to `90+`**)
+3. **Overall Home Health Score**: `round(0.75 * 79.0 + 0.25 * 53) = 73 / 100` (**Amber — 2 quick tasks will bring the house back to `90+`**)
 
-Clearing the Bosch drain trap (`5 mins`) immediately jumps its score from `53 → 100`, lifting the **Home Health Score** from **`72` → `87`**—giving an instant, visible reward for five minutes of preventive care.
+Clearing the Bosch drain trap (`5 mins`) immediately jumps its score from `53 → 100`, lifting the **Home Health Score** from **`73` → `85`**—giving an instant, visible reward for five minutes of preventive care.

@@ -1,0 +1,17 @@
+{
+  "name": "maintain",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "bun test packages/core/src/decay.test.ts",
+    "dev:api": "bun run --cwd apps/api dev",
+    "dev:mobile": "bunx --cwd apps/mobile expo start --lan",
+    "web:mobile": "bunx --cwd apps/mobile expo start --web",
+    "build:pwa": "cd apps/mobile && bunx expo export --platform web && bun ../../scripts/inject-pwa-tags.ts",
+    "typecheck:core": "bunx tsc --noEmit -p packages/core/tsconfig.json",
+    "typecheck:api": "bunx tsc --noEmit -p apps/api/tsconfig.json"
+  }
+}

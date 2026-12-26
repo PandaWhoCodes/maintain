@@ -15,10 +15,9 @@ Physical home maintenance already carries enough sharp corners and intimidation.
 - **Buttons, Chips & Badges:** Full pill geometry (`9999px` radius)—every interactive action looks immediately touchable and friendly.
 - **Icons, Gauges & Dividers:** Rounded stroke caps and joins (`stroke-linecap: round`, `stroke-linejoin: round`) at `2px` weight; soft tonal washes instead of sharp divider lines.
 
-### Editorial Line-and-Wash Artwork
-The warm ink-and-watercolor illustration style from our project README is the **actual visual language of the app**:
-- Every appliance in the catalog, every variant choice (*Top-Load* vs. *Front-Load*), and every 2-minute DIY playbook step uses hand-crafted line-and-wash artwork rather than sterile stock photography or generic vector clipart.
-- Care points on machines (like the bottom-right drain flap on a front-load washer, or the washable filter on a vacuum) glow softly with watercolor highlights so you immediately see *where* on the physical machine to look.
+### Editorial Line-and-Wash Artwork & Hugeicons Squircle Glyphs
+- **Hero & Onboarding Editorial Art:** Hand-crafted warm ink-and-watercolor illustrations anchor major moments and documentation.
+- **Appliance & Variant Icons (`Hugeicons Rounded`, MIT License):** Every appliance tile, variant card (*Front-Load vs. Top-Load*, *Split vs. Window*, *Petrol vs. EV Scooty/Car*, *RO vs. UV*), and DIY playbook step uses **Hugeicons continuous squircle vectors** (`stroke-linecap: round`, `stroke-linejoin: round`) seated on a soft watercolor cushion (`#E3EFE6` Sage, `#F7EBDA` Ochre, `#F6E2DC` Terracotta, `#E2EAF1` Slate) with a subtle `22%` inner duotone tint and glowing care-point indicators.
 
 ---
 
